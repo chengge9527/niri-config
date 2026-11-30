@@ -1,0 +1,92 @@
+# 配置文件路径：
+# Linux / macOS: ~/.config/alacritty/alacritty.toml
+# Windows: %APPDATA%\alacritty\alacritty.toml
+
+[terminal]
+# 默认启动的 Shell（如 zsh 路径不同，可用 `which zsh` 查看并替换）
+shell = { program = "/bin/zsh", args = ["-l"] }
+
+[env]
+TERM = "xterm-256color"
+# LANG = "zh_CN.UTF-8"
+# LANGUAGE = "zh_CN:en_US"
+
+[window]
+# 背景不透明度 (0.0 全透明 - 1.0 不透明)
+opacity = 0.90
+
+# 窗口内边距，留出呼吸感
+padding = { x = 10, y = 8 }
+dynamic_padding = true
+
+# 窗口边框与标题栏样式："Full" (完整) | "None" (无边框) | "Transparent" (macOS 透明标题栏)
+decorations = "Full"
+
+# 启动模式："Windowed" | "Maximized" | "Fullscreen"
+startup_mode = "Windowed"
+
+[scrolling]
+# 历史回滚行数
+history = 10000
+multiplier = 3
+
+[font]
+# 字体设置（建议安装 Nerd Font 以正常显示终端图标）
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic = { family = "JetBrainsMono Nerd Font", style = "Italic" }
+
+# 字号大小
+size = 13.0
+
+# 字符间距微调
+offset = { x = 0, y = 1 }
+
+[cursor]
+style = { shape = "Block", blinking = "On" }
+blink_interval = 500
+unfocused_hollow = true
+
+# [cursor]
+# style = { shape = "Underline", blinking = "On" }
+# blink_interval = 500
+# unfocused_hollow = true
+
+[mouse]
+# 输入时自动隐藏鼠标指针
+hide_when_typing = true
+
+[selection]
+# 选中文本时自动复制到系统剪贴板
+save_to_clipboard = true
+
+# -------------------------------------------------------------------
+# 配色方案：Tokyo Night
+# -------------------------------------------------------------------
+[colors.primary]
+background = "#1a1b26"
+foreground = "#c0caf5"
+
+[colors.cursor]
+text = "#1a1b26"
+cursor = "#c0caf5"
+
+[colors.normal]
+black   = "#15161e"
+red     = "#f7768e"
+green   = "#9ece6a"
+yellow  = "#e0af68"
+blue    = "#7aa2f7"
+magenta = "#bb9af7"
+cyan    = "#7dcfff"
+white   = "#a9b1d6"
+
+[colors.bright]
+black   = "#414868"
+red     = "#f7768e"
+green   = "#9ece6a"
+yellow  = "#e0af68"
+blue    = "#7aa2f7"
+magenta = "#bb9af7"
+cyan    = "#7dcfff"
+white   = "#c0caf5"
